@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aprende Inglés Interactivo - 300 Palabras</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>🇬🇧 Vocabulario Interactivo (300 Palabras) 🇺🇸</h1>
+      <p>Haz clic en la tarjeta para ver la traducción o presiona Escuchar</p>
+      
+      <div class="filtros">
+        <select id="categoria">
+          <option value="todas">Todas las categorías (300)</option>
+          <option value="tecnologia">Tecnología y Software (50)</option>
+          <option value="verbos">Verbos Esenciales (50)</option>
+          <option value="cotidiano">Vida Cotidiana (50)</option>
+          <option value="trabajo">Trabajo y Negocios (50)</option>
+          <option value="adjetivos">Adjetivos (50)</option>
+          <option value="viajes">Viajes y Lugares (50)</option>
+        </select>
+
+        <input type="text" id="buscador" placeholder="🔍 Buscar palabra...">
+      </div>
+    </header>
+
+    <section class="flashcard-area">
+      <div class="progreso-texto" id="contador">Palabra 1 de 300</div>
+      
+      <div class="tarjeta" id="tarjeta">
+        <span class="etiqueta-tema" id="etiqueta-tema">TECNOLOGIA</span>
+        <h2 class="palabra-ingles" id="palabra-ingles">Developer</h2>
+        <p class="fonetica">Haz clic para voltear</p>
+        
+        <div class="traduccion-caja oculto" id="traduccion-caja">
+          <hr>
+          <h3 class="palabra-espanol" id="palabra-espanol">Desarrollador</h3>
+          <p class="ejemplo" id="ejemplo">"Practice using Developer in English."</p>
+        </div>
+      </div>
+
+      <div class="controles">
+        <button type="button" id="btn-anterior" class="btn btn-secundario">⬅ Anterior</button>
+        <button type="button" id="btn-audio" class="btn btn-audio">🔊 Escuchar</button>
+        <button type="button" id="btn-voltear" class="btn btn-principal">👁 Traducir</button>
+        <button type="button" id="btn-siguiente" class="btn btn-secundario">Siguiente ➡</button>
+      </div>
+    </section>
+
+    <section class="quiz-box">
+      <h3>🎯 Práctica Rápida: ¿Qué significa?</h3>
+      <p class="quiz-pregunta" id="quiz-palabra">Keyboard</p>
+      <div class="quiz-opciones" id="quiz-opciones"></div>
+      <p class="quiz-feedback" id="quiz-feedback"></p>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
